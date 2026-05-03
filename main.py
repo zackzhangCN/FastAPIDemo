@@ -23,7 +23,7 @@ if ENABLE_OPENAPI:
 
 # 添加路由
 app.include_router(health_router.router)
-app.include_router(demo1_router.router)
+app.include_router(demo_router.router)
 app.include_router(upload_router.router)
 
 if __name__ == "__main__":
